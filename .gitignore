@@ -1,0 +1,12 @@
+.venv/ 
+__pycache__/ 
+outputs/ 
+ocr_output/ 
+ocr_output_hf_local/ 
+*.safetensors 
+*.bin 
+*.pt 
+*.pth 
+model/ 
+*.log 
+*.csv
